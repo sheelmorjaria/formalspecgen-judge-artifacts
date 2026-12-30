@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "judge": "prusti",
+  "version": "2024-03-26-1504",
+  "upstream_binary_url": "https://github.com/viperproject/prusti-dev/releases/download/v-2024-03-26-1504/prusti-release-ubuntu.zip",
+  "binary_asset": "prusti-release-ubuntu-2024-03-26-1504.zip",
+  "rust_toolchain": "nightly-2023-09-15",
+  "source_commits": {
+    "prusti": "0d4a8d497ac1e540d48ef50a031d53b4e3ae36e2",
+    "viperserver": "1d84c3e5f523343666c81caa02291d6d86283880",
+    "silicon": "cb319dee9508059f8c8f93f064294230ee413fce",
+    "carbon": "0abec1c51b2c46b6b7a6dcca65ccbe29c7eacf2d",
+    "silver": "c5ce6cd1a12c778bd254c2f7d10ba44654f08378"
+  },
+  "license_review": {
+    "prusti_and_viper": "MPL-2.0 with upstream exceptions; exact sources retained",
+    "z3_and_boogie": "MIT notices retained in unchanged archive",
+    "jna": "Apache-2.0 alternative; notice retained in JAR",
+    "other_dependencies": "original notices retained; locked Rust dependency source files included"
+  },
+  "qualification_claim": "preserved bytes only; not an execution qualification",
+  "assets": {
+    "PRUSTI-LICENSE.txt": {
+      "sha256": "ae24eac26bf77691a41621c6bd1126fac93e15384e75acfe86f5d78568870202",
+      "size": 17567
+    },
+    "carbon-0abec1c51b2c46b6b7a6dcca65ccbe29c7eacf2d-source.tar.gz": {
+      "sha256": "a54fd6b9e129e366094cd1885fe6d6fe74b181bee762f5c6a2059ab683438898",
+      "size": 173140
+    },
+    "prusti-0d4a8d497ac1e540d48ef50a031d53b4e3ae36e2-source.tar.gz": {
+      "sha256": "70e814131477e8cf139c9cedf516c0f8d194ceb7a8c7e5cb5faf1b2a0352d4e1",
+      "size": 1370052
+    },
+    "prusti-2024-source-with-rust-dependencies.tar.gz": {
+      "sha256": "e376b4e03723f06623983e437a91d0700fdbf3a8bcf9bbafe35247b9c38fb998",
+      "size": 88178831
+    },
+    "prusti-2024-third-party-notices.tar.gz": {
+      "sha256": "8a5dc3b1de409b1107e8239b62aa33e2edcee9c9196d79e16f6ed11a46488069",
+      "size": 13905
+    },
+    "prusti-release-ubuntu-2024-03-26-1504.zip": {
+      "sha256": "1f504aa6b26169e8438c9e98624f800c20a6193a997df19768b28d8173b35057",
+      "size": 144732649
+    },
+    "silicon-cb319dee9508059f8c8f93f064294230ee413fce-source.tar.gz": {
+      "sha256": "8e491f763b95f14e5f415deff40e91df85c10ba5abeea39c3e460a5477fb372e",
+      "size": 1748424
+    },
+    "silver-c5ce6cd1a12c778bd254c2f7d10ba44654f08378-source.tar.gz": {
+      "sha256": "f7dfe61774933975b52331b910867f27c7a2981e2876d50ae40cc4fe21b5ff82",
+      "size": 1324393
+    },
+    "viperserver-1d84c3e5f523343666c81caa02291d6d86283880-source.tar.gz": {
+      "sha256": "977902d0b6acf0b1aa650a14dd5cfe87f6cd5931170dcf77a657680f0828c296",
+      "size": 10195172
+    }
+  }
+}
