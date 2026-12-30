@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "judge": "prusti",
+  "version": "2026-11-27-1309",
+  "upstream_binary_url": "https://github.com/prusti/prusti/releases/download/v-2026-11-27-1309/prusti-release-ubuntu-latest.zip",
+  "binary_asset": "prusti-release-ubuntu-2026-11-27-1309.zip",
+  "rust_toolchain": "nightly-2026-08-15",
+  "source_commits": {
+    "prusti": "682edd0677366365f2ea07c1c20cd11c5762dcab",
+    "pcg": "071783bf25820bf04e7c8fa69c10c05362250d1e",
+    "viperserver": "e7163dc55b9113afc7db311e10c4e816a8a44b86",
+    "silicon": "6b540aa45e5af214f4727b7be463ce84b328fabd",
+    "carbon": "d9a8b50384ce8c91a1ab50ac572df5d43149baa9",
+    "silver": "f02e7010639f314447d74732146644565aa8d135"
+  },
+  "license_review": {
+    "prusti_and_viper": "original MPL-2.0 terms and exceptions retained with exact sources",
+    "pcg_and_rust_dependencies": "exact source and notices included in source-with-rust-dependencies archive",
+    "bundled_third_parties": "original archive and JAR license notices retained"
+  },
+  "qualification_claim": "preserved upstream candidate bytes; consuming revision still requires CI qualification",
+  "assets": {
+    "PRUSTI-LICENSE.txt": {
+      "sha256": "ae24eac26bf77691a41621c6bd1126fac93e15384e75acfe86f5d78568870202",
+      "size": 17567
+    },
+    "carbon-d9a8b50384ce8c91a1ab50ac572df5d43149baa9-source.tar.gz": {
+      "sha256": "06a770d7ee4cfc38f068e63486b0065e4f8c4ef167c485d6e61851b264582337",
+      "size": 198947
+    },
+    "pcg-071783bf25820bf04e7c8fa69c10c05362250d1e-source.tar.gz": {
+      "sha256": "551372795d8ff300bc8802428968e67e8538462d6a488f525774ceb5a1bc2845",
+      "size": 2294525
+    },
+    "prusti-2026-source-with-rust-dependencies.tar.gz": {
+      "sha256": "d38f61e14f49dd586e21aa57eaf392181ddf590e5318f13e06ff0800bc63d7c6",
+      "size": 71518550
+    },
+    "prusti-2026-third-party-notices.tar.gz": {
+      "sha256": "25792d64ad42847504f8a917b308b1456d36ae822b699f0081644394f0bf31ff",
+      "size": 13621
+    },
+    "prusti-682edd0677366365f2ea07c1c20cd11c5762dcab-source.tar.gz": {
+      "sha256": "db15d50e947cee2d0126b67a565afd88f4acd3dd81d03672112bbd9872efcbcf",
+      "size": 1102717
+    },
+    "prusti-release-ubuntu-2026-11-27-1309.zip": {
+      "sha256": "a76ae301b8184cfaf01e76f36cca858fc45bffa97f7eb22da84061242c104af4",
+      "size": 142756443
+    },
+    "silicon-6b540aa45e5af214f4727b7be463ce84b328fabd-source.tar.gz": {
+      "sha256": "1328fb22e910ca9dbc2e77ddb44c26f7b78c7b1ddc00d796635435f179a1e398",
+      "size": 1862292
+    },
+    "silver-f02e7010639f314447d74732146644565aa8d135-source.tar.gz": {
+      "sha256": "fe924cca06aa672e35b8a01676255b8f3079f9411e4646c0853b315c27e18769",
+      "size": 1454908
+    },
+    "source-commits.json": {
+      "sha256": "584250eac48877f8b855b7f4ecf3d05dcec0a740ee85e96d900da214af0d71f1",
+      "size": 342
+    },
+    "viperserver-e7163dc55b9113afc7db311e10c4e816a8a44b86-source.tar.gz": {
+      "sha256": "ee3b4f74f985c4536b4a703e740ccd2e3ed4f7caf1d4a7c32e00e9fd855d8e89",
+      "size": 10231982
+    }
+  }
+}
